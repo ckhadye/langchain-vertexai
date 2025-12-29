@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "langchain-gcloud"
+version = "0.1.0"
+description = ""
+authors = ["Chetan K <chetan.khadye@gmail.com>"]
+readme = "README.md"
+packages = [
+    { include = "app" },
+]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+uvicorn = "^0.23.2"
+langserve = {extras = ["server"], version = ">=0.0.30"}
+cloud-sql-python-connector = {extras = ["pg8000"], version = "^1.19.0"}
+pg8000 = "^1.31.5"
+langchain-google-vertexai = "^3.2.0"
+langchain = "^1.2.0"
+langchain-postgres = "^0.0.16"
+langchain-community = "^0.4.1"
+pydantic = "^2.12.5"
+langchain-google-genai = "^4.1.2"
+
+[tool.poetry.group.dev.dependencies]
+langchain-cli = ">=0.0.15"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
